@@ -25,7 +25,8 @@ dependencies = [
     "requests",
     "requests-mock",
     "ruff",
-    "sentry-sdk",
+    # Fillmore 2.2 uses send_default_pii, which Sentry SDK 3 removed.
+    "sentry-sdk<3",
     "sphinx",
     "sphinx-rtd-theme",
     "sphinxcontrib-httpdomain",
